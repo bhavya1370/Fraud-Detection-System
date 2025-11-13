@@ -1,0 +1,50 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Streamlit cache
+.streamlit/
+.cache/
+
+# Model and data artifacts
+model/*.pkl
+*.csv
+*.json
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+
+# Ollama model cache 
+ollama/
+
+#dataset
+data/*.csv
